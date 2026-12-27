@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "anarchiaknockback",
+  "version": "1.0.0",
+  "name": "AnarchiaKnockback",
+  "description": "Wypycha graczy na anarchia.gg , /bpv start",
+  "authors": ["Pasat"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.discordlogger.DiscordLogger"
+    ]
+  },
+  "mixins": [
+    "discordlogger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.4"
+  }
+}
